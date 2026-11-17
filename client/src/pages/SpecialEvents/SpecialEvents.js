@@ -5,7 +5,7 @@ import specialEvents4 from "../../assets/images/mom-fitness.jpeg";
 import specialEvents13 from "../../assets/images/soca.jpeg";
 import specialEvents14 from "../../assets/images/bellprincess.jpeg";
 import specialEvents15 from "../../assets/images/santatown.jpeg";
-// import specialEvents16 from "../../assets/images/workshop.jpeg";
+import specialEvents16 from "../../assets/images/newyear.jpeg";
 
 const SpecialEvents = () => {
   const [selectedMedia, setSelectedMedia] = useState(null);
@@ -181,6 +181,17 @@ const SpecialEvents = () => {
           >
             Click Here to Register!
           </button>
+        </div>
+      </div>
+      <div className="special-events__card-wrapper">
+        <div className="special-events__image-container">
+          <img
+            src={specialEvents16}
+            alt="Special Event"
+            className="special-events__image"
+            onClick={() => openMedia(specialEvents16)}
+          />
+          <button className="special-events__button">Coming Soon!</button>
         </div>
       </div>
 
