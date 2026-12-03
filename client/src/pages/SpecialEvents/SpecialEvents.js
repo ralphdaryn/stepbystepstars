@@ -3,9 +3,9 @@ import { useState } from "react";
 import specialEvents3 from "../../assets/images/smallgrouptrain.jpeg";
 import specialEvents4 from "../../assets/images/mom-fitness.jpeg";
 import specialEvents13 from "../../assets/images/soca.jpeg";
-import specialEvents14 from "../../assets/images/bellprincess.jpeg";
 import specialEvents15 from "../../assets/images/santatown.jpeg";
 import specialEvents16 from "../../assets/images/newyear.jpeg";
+import specialEvents17 from "../../assets/images/fitnesspost.jpg";
 
 const SpecialEvents = () => {
   const [selectedMedia, setSelectedMedia] = useState(null);
@@ -31,28 +31,21 @@ const SpecialEvents = () => {
 
   const linkToBuyTickets2 = () => {
     openRegistrationLink(
-      "https://www.wellnessliving.com/rs/catalog-list.html?a_shop_category%5B%5D=1102551&a_shop_category%5B%5D=1102664&is_filter=1&k_business=651877",
+      "https://app.wellnessliving.com/rs/catalog-list.html?a_shop_category%5B%5D=1102551&a_shop_category%5B%5D=1102664&is_filter=1&k_business=651877",
     );
   };
 
   const linkToBuyTickets7 = () => {
     openRegistrationLink(
-      "https://www.wellnessliving.com/rs/catalog-list.html?a_shop_category%5B%5D=1102551&a_shop_category%5B%5D=1102664&is_filter=1&k_business=651877",
-      "strollerfit",
+      "https://app.wellnessliving.com/rs/catalog-payment.html?k_id=4386559&sid_purchase_item=promotion&id_sale=1&k_business=651877",
+      "small group train",
     );
   };
 
   const linkToBuyTickets11 = () => {
     openRegistrationLink(
-      "  https://www.wellnessliving.com/rs/event/step_by_step_club?k_class=994471&k_class_tab=66373",
-      "soca",
-    );
-  };
-
-  const linkToBuyTickets12 = () => {
-    openRegistrationLink(
-      "https://www.wellnessliving.com/rs/event/step_by_step_club?k_class=875165&k_class_tab=66373",
-      "soca",
+      " https://app.wellnessliving.com/rs/catalog-view.html?k_business=651877&id_sale=1&k_id=4392286",
+      "fitnesspost",
     );
   };
 
@@ -63,12 +56,12 @@ const SpecialEvents = () => {
     );
   };
 
-  // const linkToBuyTickets14 = () => {
-  //   openRegistrationLink(
-  //     "  https://www.wellnessliving.com/rs/event/step_by_step_club?k_class=1045491&k_class_tab=66373",
-  //     "soca",
-  //   );
-  // };
+  const linkToBuyTickets12 = () => {
+    openRegistrationLink(
+      " https://app.wellnessliving.com/rs/catalog-view.html?k_business=651877&id_sale=3&k_id=1055170",
+      "soca",
+    );
+  };
 
   return (
     <div className="special-events">
@@ -122,54 +115,6 @@ const SpecialEvents = () => {
       <div className="special-events__card-wrapper">
         <div className="special-events__image-container">
           <img
-            src={specialEvents13}
-            alt="Special Event"
-            className="special-events__image"
-            onClick={() => openMedia(specialEvents13)}
-          />
-          <button
-            className="special-events__button"
-            onClick={linkToBuyTickets11}
-          >
-            Click Here to Register!
-          </button>
-        </div>
-      </div>
-      {/* <div className="special-events__card-wrapper">
-        <div className="special-events__image-container">
-          <img
-            src={specialEvents16}
-            alt="Special Event"
-            className="special-events__image"
-            onClick={() => openMedia(specialEvents15)}
-          />
-          <button
-            className="special-events__button"
-            onClick={linkToBuyTickets14}
-          >
-            Click Here to Register!
-          </button>
-        </div>
-      </div> */}
-      <div className="special-events__card-wrapper">
-        <div className="special-events__image-container">
-          <img
-            src={specialEvents14}
-            alt="Special Event"
-            className="special-events__image"
-            onClick={() => openMedia(specialEvents14)}
-          />
-          <button
-            className="special-events__button"
-            onClick={linkToBuyTickets12}
-          >
-            Click Here to Register!
-          </button>
-        </div>
-      </div>
-      <div className="special-events__card-wrapper">
-        <div className="special-events__image-container">
-          <img
             src={specialEvents15}
             alt="Special Event"
             className="special-events__image"
@@ -178,6 +123,23 @@ const SpecialEvents = () => {
           <button
             className="special-events__button"
             onClick={linkToBuyTickets13}
+          >
+            Click Here to Register!
+          </button>
+        </div>
+      </div>
+
+      <div className="special-events__card-wrapper">
+        <div className="special-events__image-container">
+          <img
+            src={specialEvents17}
+            alt="Special Event"
+            className="special-events__image"
+            onClick={() => openMedia(specialEvents17)}
+          />
+          <button
+            className="special-events__button"
+            onClick={linkToBuyTickets11}
           >
             Click Here to Register!
           </button>
@@ -192,6 +154,23 @@ const SpecialEvents = () => {
             onClick={() => openMedia(specialEvents16)}
           />
           <button className="special-events__button">Coming Soon!</button>
+        </div>
+      </div>
+
+      <div className="special-events__card-wrapper">
+        <div className="special-events__image-container">
+          <img
+            src={specialEvents13}
+            alt="Special Event"
+            className="special-events__image"
+            onClick={() => openMedia(specialEvents13)}
+          />
+          <button
+            className="special-events__button"
+            onClick={linkToBuyTickets12}
+          >
+            Click Here to Register!
+          </button>
         </div>
       </div>
 
