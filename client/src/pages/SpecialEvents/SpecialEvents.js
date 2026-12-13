@@ -56,6 +56,13 @@ const SpecialEvents = () => {
     );
   };
 
+  const linkToBuyTickets14 = () => {
+    openRegistrationLink(
+      "    https://app.wellnessliving.com/rs/event/step_by_step_club?k_class=1053865&k_class_tab=66373",
+      "santa",
+    );
+  };
+
   const linkToBuyTickets12 = () => {
     openRegistrationLink(
       " https://app.wellnessliving.com/rs/catalog-view.html?k_business=651877&id_sale=3&k_id=1055170",
@@ -145,6 +152,7 @@ const SpecialEvents = () => {
           </button>
         </div>
       </div>
+
       <div className="special-events__card-wrapper">
         <div className="special-events__image-container">
           <img
@@ -153,7 +161,12 @@ const SpecialEvents = () => {
             className="special-events__image"
             onClick={() => openMedia(specialEvents16)}
           />
-          <button className="special-events__button">Coming Soon!</button>
+          <button
+            className="special-events__button"
+            onClick={linkToBuyTickets14}
+          >
+            Click Here to Register!
+          </button>
         </div>
       </div>
 
